@@ -1,6 +1,6 @@
 # NAME: Ai_other
 # 由 Surge/Ai_other.list 转换（DOMAIN→HOST 等，去掉 no-resolve，删除 QX 不支持的 PROCESS-NAME / URL-REGEX / AND）
-# TOTAL: 35
+# TOTAL: 44
 HOST-SUFFIX,openrouter.ai,Ai_other
 HOST-SUFFIX,x.ai,Ai_other
 HOST-SUFFIX,grok.com,Ai_other
@@ -36,3 +36,12 @@ HOST-SUFFIX,museagent.com,Ai_other
 HOST-SUFFIX,metaaivm.com,Ai_other
 HOST-SUFFIX,metaaiusercontent.com,Ai_other
 HOST-SUFFIX,meta-ai-realtime.facebook.com,Ai_other
+HOST-SUFFIX,antigravity-pa.googleapis.com,Ai_other
+HOST-SUFFIX,antigravity.google.com,Ai_other
+HOST-SUFFIX,labs.google,Ai_other
+HOST-SUFFIX,jules.google,Ai_other
+HOST-SUFFIX,jules.google.com,Ai_other
+HOST-SUFFIX,ai.google.dev,Ai_other
+HOST-SUFFIX,gemini.google,Ai_other
+HOST-SUFFIX,notebooklm.google,Ai_other
+HOST-SUFFIX,stitch.withgoogle.com,Ai_other

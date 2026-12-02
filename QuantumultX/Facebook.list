@@ -1,15 +1,11 @@
 # NAME: Facebook
 # 由 Surge/Facebook.list 转换（DOMAIN→HOST 等，去掉 no-resolve，删除 QX 不支持的 PROCESS-NAME / URL-REGEX / AND）
-# TOTAL: 572
+# TOTAL: 519
 HOST-SUFFIX,aboutfacebook.com,Facebook
 HOST-SUFFIX,accessfacebookfromschool.com,Facebook
 HOST-SUFFIX,accountkit.com,Facebook
 HOST-SUFFIX,acebooik.com,Facebook
 HOST-SUFFIX,acebook.com,Facebook
-HOST-SUFFIX,achat-followers-instagram.com,Facebook
-HOST-SUFFIX,acheter-followers-instagram.com,Facebook
-HOST-SUFFIX,acheterdesfollowersinstagram.com,Facebook
-HOST-SUFFIX,acheterfollowersinstagram.com,Facebook
 HOST-SUFFIX,advancediddetection.com,Facebook
 HOST-SUFFIX,askfacebook.net,Facebook
 HOST-SUFFIX,askfacebook.org,Facebook
@@ -26,7 +22,6 @@ HOST-SUFFIX,buyingfacebooklikes.com,Facebook
 HOST-SUFFIX,buyoculus.com,Facebook
 HOST-SUFFIX,careersatfb.com,Facebook
 HOST-SUFFIX,carstagram.com,Facebook
-HOST-SUFFIX,cdninstagram.com,Facebook
 HOST-SUFFIX,celebgramme.com,Facebook
 HOST-SUFFIX,chickstagram.com,Facebook
 HOST-SUFFIX,china-facebook.com,Facebook
@@ -413,37 +408,6 @@ HOST-SUFFIX,instagda.com,Facebook
 HOST-SUFFIX,instagify.com,Facebook
 HOST-SUFFIX,instagmania.com,Facebook
 HOST-SUFFIX,instagor.com,Facebook
-HOST-SUFFIX,instagr.am,Facebook
-HOST-SUFFIX,instagram-brand.com,Facebook
-HOST-SUFFIX,instagram-engineering.com,Facebook
-HOST-SUFFIX,instagram-help.com,Facebook
-HOST-SUFFIX,instagram-press.com,Facebook
-HOST-SUFFIX,instagram-press.net,Facebook
-HOST-SUFFIX,instagram.com,Facebook
-HOST-SUFFIX,instagramci.com,Facebook
-HOST-SUFFIX,instagramcn.com,Facebook
-HOST-SUFFIX,instagramdi.com,Facebook
-HOST-SUFFIX,instagramhashtags.net,Facebook
-HOST-SUFFIX,instagramhilecim.com,Facebook
-HOST-SUFFIX,instagramhilesi.org,Facebook
-HOST-SUFFIX,instagramium.com,Facebook
-HOST-SUFFIX,instagramizlenme.com,Facebook
-HOST-SUFFIX,instagramkusu.com,Facebook
-HOST-SUFFIX,instagramlogin.com,Facebook
-HOST-SUFFIX,instagramm.com,Facebook
-HOST-SUFFIX,instagramn.com,Facebook
-HOST-SUFFIX,instagrampartners.com,Facebook
-HOST-SUFFIX,instagramphoto.com,Facebook
-HOST-SUFFIX,instagramq.com,Facebook
-HOST-SUFFIX,instagramsepeti.com,Facebook
-HOST-SUFFIX,instagramtakipcisatinal.net,Facebook
-HOST-SUFFIX,instagramtakiphilesi.com,Facebook
-HOST-SUFFIX,instagramtips.com,Facebook
-HOST-SUFFIX,instagramtr.com,Facebook
-HOST-SUFFIX,instagran.com,Facebook
-HOST-SUFFIX,instagranm.com,Facebook
-HOST-SUFFIX,instagrem.com,Facebook
-HOST-SUFFIX,instagrm.com,Facebook
 HOST-SUFFIX,instagtram.com,Facebook
 HOST-SUFFIX,instagy.com,Facebook
 HOST-SUFFIX,instamgram.com,Facebook
@@ -493,10 +457,7 @@ HOST-SUFFIX,oculusforbusiness.com,Facebook
 HOST-SUFFIX,oculusrift.com,Facebook
 HOST-SUFFIX,oculusvr.com,Facebook
 HOST-SUFFIX,ogp.me,Facebook
-HOST-SUFFIX,oninstagram.com,Facebook
 HOST-SUFFIX,online-deals.net,Facebook
-HOST-SUFFIX,online-instagram.com,Facebook
-HOST-SUFFIX,onlineinstagram.com,Facebook
 HOST-SUFFIX,opencreate.org,Facebook
 HOST-SUFFIX,opengraphprotocol.com,Facebook
 HOST-SUFFIX,opengraphprotocol.org,Facebook
@@ -520,22 +481,9 @@ HOST-SUFFIX,terragraph.com,Facebook
 HOST-SUFFIX,thefacebook.com,Facebook
 HOST-SUFFIX,thefacebook.net,Facebook
 HOST-SUFFIX,thefind.com,Facebook
-HOST-SUFFIX,theinstagramhack.com,Facebook
 HOST-SUFFIX,toplayerserver.com,Facebook
 HOST-SUFFIX,viewpointsfromfacebook.com,Facebook
 HOST-SUFFIX,wa.me,Facebook
-HOST-SUFFIX,web-instagram.net,Facebook
-HOST-SUFFIX,whatsapp-plus.info,Facebook
-HOST-SUFFIX,whatsapp-plus.me,Facebook
-HOST-SUFFIX,whatsapp-plus.net,Facebook
-HOST-SUFFIX,whatsapp.biz,Facebook
-HOST-SUFFIX,whatsapp.cc,Facebook
-HOST-SUFFIX,whatsapp.com,Facebook
-HOST-SUFFIX,whatsapp.info,Facebook
-HOST-SUFFIX,whatsapp.net,Facebook
-HOST-SUFFIX,whatsapp.org,Facebook
-HOST-SUFFIX,whatsapp.tv,Facebook
-HOST-SUFFIX,whatsappbrand.com,Facebook
 HOST-SUFFIX,whyfacebook.com,Facebook
 HOST-SUFFIX,workplace.com,Facebook
 HOST-SUFFIX,workplaceusecases.com,Facebook
@@ -543,7 +491,6 @@ HOST-SUFFIX,worldhack.com,Facebook
 HOST-SUFFIX,www-facebook.com,Facebook
 HOST-SUFFIX,wwwfacebok.com,Facebook
 HOST-SUFFIX,wwwfacebook.com,Facebook
-HOST-SUFFIX,wwwinstagram.com,Facebook
 HOST-SUFFIX,wwwmfacebook.com,Facebook
 HOST-SUFFIX,yogalayout.com,Facebook
 HOST-SUFFIX,zuckerberg.com,Facebook

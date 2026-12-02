@@ -1,6 +1,6 @@
 # NAME: Direct
 # 由 Surge/Direct.list 转换（DOMAIN→HOST 等，去掉 no-resolve，删除 QX 不支持的 PROCESS-NAME / URL-REGEX / AND）
-# TOTAL: 229
+# TOTAL: 239
 HOST,apd-pcdnwxlogin.teg.tencent-cloud.net,Direct
 HOST,btrace.qq.com,Direct
 HOST,dldir1.qq.com,Direct
@@ -230,3 +230,13 @@ HOST-SUFFIX,wtturl.cn,Direct
 HOST-SUFFIX,365yg.com,Direct
 HOST-SUFFIX,ixigua.com,Direct
 HOST-SUFFIX,ttwebview.com,Direct
+HOST-SUFFIX,csgo.wmsj.cn,Direct
+HOST-SUFFIX,dl.steam.clngaa.com,Direct
+HOST-SUFFIX,dl.steam.ksyna.com,Direct
+HOST-SUFFIX,dota2.wmsj.cn,Direct
+HOST-SUFFIX,st.dl.bscstorage.net,Direct
+HOST-SUFFIX,st.dl.eccdnx.com,Direct
+HOST-SUFFIX,st.dl.pinyuncloud.com,Direct
+HOST-SUFFIX,steamcontent.tnkjmec.com,Direct
+HOST-SUFFIX,steamstatic.com.8686c.com,Direct
+HOST-SUFFIX,wmsjsteam.com,Direct
