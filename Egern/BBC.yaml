@@ -19,10 +19,12 @@ domain_set:
   - "vs-hls-pushb-uk-live.akamaized.net"
 domain_suffix_set:
   - "bbc"
+  - "bbc-reporting-api.app"
   - "bbc.co"
   - "bbc.co.uk"
   - "bbc.com"
   - "bbc.in"
+  - "bbc.mp-pxcdn.com"
   - "bbc.net.uk"
   - "bbcchinese.com"
   - "bbcfmt.hs.llnwd.net"
@@ -34,5 +36,7 @@ domain_suffix_set:
   - "bbcverticals.com"
   - "bidi.net.uk"
 domain_keyword_set:
+  - "-ww-gcomm-live.akamaized"
+  - "-ww-live.akamaized"
   - "bbcfmt"
   - "uk-live"
