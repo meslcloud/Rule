@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "api-adservices.apple.com"
+      ],
       "domain_keyword": [
         "apple-support.akadns.net",
         "apple.com.akadns.net",
